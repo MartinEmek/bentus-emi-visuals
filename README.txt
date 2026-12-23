@@ -1,19 +1,19 @@
-BENTUS-EMI VISUALS — LANDING WEBSITE
+BENTUS-EMI VISUALS — GALLERY UPDATE
+====================================
+This update preserves the design and layout of the current live GitHub Pages site
+and adds a responsive Gallery section with a navigation link.
 
-HOW TO PREVIEW
-1. Extract the ZIP folder.
-2. Open index.html in a web browser.
-3. Keep the assets folder beside index.html so the flyer image loads.
+To update the live website:
+1. Open your GitHub repository: https://github.com/MartinEmek/bentus-emi-visuals
+2. Open index.html and choose Edit (pencil icon).
+3. Replace its contents with the index.html supplied in this ZIP, then commit to main.
+   Alternatively, upload this index.html and choose to replace the existing file.
+4. Keep your existing assets/bentus-emi-flyer.png file in the repository.
+5. Wait for GitHub Pages to publish the update.
 
-WHAT IS INCLUDED
-- Responsive one-page landing website
-- Services and four package descriptions
-- Starting price of ₦200,000
-- Prominent flexible-package enquiry section
-- WhatsApp, telephone and booking links
-- Promotional flyer image supplied in the conversation
+Gallery images are sample remote images. Replace their image URLs with your own
+portfolio photographs when ready. The fifth sample photo URL may be replaced too;
+all gallery cards use standard <img> elements.
 
-BEFORE PUBLISHING
-- Replace the illustrative images embedded in the flyer with your own portfolio photographs if desired.
-- Confirm the package deliverables, phone numbers, travel policy and service area.
-- Upload the folder to a hosting provider (for example, Netlify, GitHub Pages or your own web host).
+The existing package descriptions, contact numbers, WhatsApp links, colours,
+and page structure have been retained from the live site.
