@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://martinemek.github.io/bentus-emi-visuals/sitemap.xml
